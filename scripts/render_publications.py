@@ -98,11 +98,12 @@ def main():
             journal = escape(paper["journal"])
             if paper.get("details"):
                 journal += ", " + escape(paper["details"])
+            status = f' · {escape(paper["status"])}' if paper.get("status") else ""
             lines.extend([
                 '<article class="publication">',
                 f'<h3><a href="https://doi.org/{doi}">{escape(paper["title"])}</a></h3>',
                 f'<p class="authors">{authors_html(paper["authors"])}</p>',
-                f'<p class="journal"><em>{journal}</em> · {year}</p>',
+                f'<p class="journal"><em>{journal}</em> · {year}{status}</p>',
                 f'<p class="doi"><a href="https://doi.org/{doi}">DOI: {doi} ↗</a></p>',
                 '</article>'
             ])

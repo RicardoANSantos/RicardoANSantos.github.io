@@ -22,6 +22,12 @@ body-classes: publications-page
 
 ```{=html}
 <article class="publication">
+<h3><a href="https://doi.org/10.1016/j.orggeochem.2026.105342">Lipid biomarker signatures of charophytes and submerged vascular macrophytes</a></h3>
+<p class="authors"><strong>Santos, R. N.</strong>, Aichner, B., Nelson, D. B., Hilt, S., &amp; Ladd, S. N.</p>
+<p class="journal"><em>Organic Geochemistry</em> · 2026 · In press</p>
+<p class="doi"><a href="https://doi.org/10.1016/j.orggeochem.2026.105342">DOI: 10.1016/j.orggeochem.2026.105342 ↗</a></p>
+</article>
+<article class="publication">
 <h3><a href="https://doi.org/10.1029/2026PA005517">North Atlantic ocean–atmosphere dynamics controlled the hydroclimate in western Iberia during the Holocene</a></h3>
 <p class="authors">Fernández-Pérez, U., <strong>Santos, R. N.</strong>, Rodrigues, T., Schefuß, E., Bao, R., Raposeiro, P., et al.</p>
 <p class="journal"><em>Paleoceanography and Paleoclimatology</em> · 2026</p>
