@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-26",
   "source": "Peer-reviewed publications: Ricardo_CV.pdf, October 2026, pages 2–3. Outreach: links supplied by Ricardo.",
   "header_photo": {
     "image": "assets/photos/ricardo-santos-lipid-biomarkers.jpeg",
@@ -8,11 +8,11 @@
   },
   "published": [
     {
-      "year": 2026,
+      "year": 2027,
       "authors": "Santos, R. N., Aichner, B., Nelson, D. B., Hilt, S., & Ladd, S. N.",
       "title": "Lipid biomarker signatures of charophytes and submerged vascular macrophytes",
       "journal": "Organic Geochemistry",
-      "status": "In press",
+      "details": "223, 105342",
       "doi": "10.1016/j.orggeochem.2026.105342"
     },
     {

@@ -54,7 +54,7 @@ body-classes: home-page
 <section class="selected-work" aria-labelledby="selected-title">
   <div class="section-heading split-heading"><div><p class="eyebrow">SELECTED PUBLICATIONS</p><h2 id="selected-title">Recent work</h2></div><a href="publications.html">Publications &amp; outreach →</a></div>
   <article class="featured-paper">
-    <div class="paper-meta">2026 · In press <span>Organic Geochemistry</span></div>
+    <div class="paper-meta">2027 <span>Organic Geochemistry</span></div>
     <h3><a href="https://doi.org/10.1016/j.orggeochem.2026.105342">Lipid biomarker signatures of charophytes and submerged vascular macrophytes</a></h3>
     <p>Comparing lipid biomarker signatures of charophytes and submerged vascular plants to better understand aquatic sources in lake-sediment records.</p>
     <a class="doi-link" href="https://doi.org/10.1016/j.orggeochem.2026.105342">Read paper ↗</a>
