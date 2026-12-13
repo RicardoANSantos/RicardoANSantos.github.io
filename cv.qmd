@@ -84,6 +84,7 @@ Geology and Natural Resources.
 
 ## Scholarships and competitive support
 
+- **6 December 2026 · Financial support** to participate in an international workshop on biomarker data standardization, analytical reproducibility, and open science, organized by Prof. Elizabeth Thomas at the University of California, Berkeley.
 - **2025 · University of Basel travel grant:** Participation in the Urbino Summer School in Paleoclimatology (USSP), Urbino, Italy.
 - **2023 · Swiss Society for Quaternary Research travel grant:** Participation in Goldschmidt, Lyon, France, with the poster *Impact of vegetation dynamics on leaf wax stable isotopes since the Younger Dryas in central Switzerland*.
 - **2023 · PAGES travel grant:** Participation in *Numerical ecology and time series analysis of marine proxy data*, Copenhagen, Denmark, led by Dr. Gavin Simpson within Arctic Cryosphere Change and Coastal Marine Ecosystems.
@@ -177,4 +178,4 @@ Geology and Natural Resources.
 </div>
 ```
 
-The October 2026 PDF contains the full record of publications, conference contributions, scholarships, and service. [View publications →](publications.qmd)
+The December 2026 PDF contains the full record of publications, conference contributions, scholarships, and service. [View publications →](publications.qmd)
