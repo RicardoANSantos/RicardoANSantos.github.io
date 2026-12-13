@@ -7,7 +7,7 @@ My research focuses on reconstructing past climates, ecosystems, and human land 
 :::
 
 ::: {.download-banner}
-[Download my full CV · PDF](assets/Ricardo_CV.pdf){.primary-link} [Last updated: 4 November 2026 (web CV) · PDF edition: October 2026]{.small-note}
+[Download my full CV · PDF](assets/Ricardo_CV.pdf){.primary-link} [Last updated: 13 December 2026 (web CV) · PDF edition: December 2026]{.small-note}
 :::
 
 ## Research expertise
@@ -125,10 +125,10 @@ Geology and Natural Resources.
 ::: {.cv-peer-review}
 **Peer reviewer**
 
-*Quaternary Science Reviews*, *Palaeogeography, Palaeoclimatology, Palaeoecology*, and *Organic Geochemistry*.
+*Quaternary Science Reviews*, *Palaeogeography, Palaeoclimatology, Palaeoecology*, *Organic Geochemistry*, and *Paleoceanography and Paleoclimatology*.
 :::
 
-- **BiG‑CV n‑alkyl lipid team contributor:** Development of standardized biomarker nomenclature and synonym mapping.
+- **BiG-CV and BiG-RAD contributor.** I contribute to controlled vocabularies for biomarkers (BiG-CV) and reproducible analytical workflows (BiG-RAD). This work includes standardizing biomarker nomenclature, mapping synonyms, improving metadata reporting, and applying FAIR data practices to support analytical reproducibility, interoperability, and open-data synthesis in organic geochemistry.
 - **2025–present:** Co-initiator, Younger Dryas Working Group, bringing together researchers across disciplines to synthesise European proxy evidence.
 - **2021–2025:** Blog Editor & Outreach Team, [EGU Climate: Past, Present and Future](https://blogs.egu.eu/divisions/cl/category/egu/).
 - Research featured in [*O Tempo Preso na Lagoa*, National Geographic Portugal (2023)](https://www.nationalgeographic.pt/meio-ambiente/o-tempo-preso-na-lagoa-do-peixao-na-serra-da-estrela_3781).
